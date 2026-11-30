@@ -378,11 +378,10 @@ licenses when using this code.
 If you find this work useful, please cite:
 
 ```bibtex
-@article{fazylov2025agora,
-    author = {Fazylov, Ramazan and Zagoruyko, Sergey and Parkin, Aleksandr and Lefkimmiatis, Stamatis and Laptev, Ivan},
-    title = {{AGORA: Adversarial Generation Of Real-time Animatable 3D Gaussian Head Avatars}},
-    journal = {arXiv preprint arXiv:2512.06438v4},
-    year = {2025},
-    url = {https://arxiv.org/abs/2512.06438v4}
+@inproceedings{fazylov2026agora,
+  title     = {{AGORA}: Adversarial Generation Of Real-time Animatable 3D Gaussian Head Avatars},
+  author    = {Fazylov, Ramazan and Zagoruyko, Sergey and Parkin, Aleksandr and Lefkimmiatis, Stamatis and Laptev, Ivan},
+  booktitle = {ECCV 2026 Workshop on Interactive Social Avatars (ISA)},
+  year      = {2026}
 }
 ```
